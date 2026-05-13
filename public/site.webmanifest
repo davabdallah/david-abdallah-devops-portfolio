@@ -1,0 +1,16 @@
+{
+  "name": "David Abdallah Portfolio",
+  "short_name": "David Abdallah",
+  "description": "Senior Cloud & DevOps Technical Lead portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050609",
+  "theme_color": "#050609",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
