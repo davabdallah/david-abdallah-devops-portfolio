@@ -7,18 +7,18 @@ import { SectionHeading } from '../ui/SectionHeading';
 const principles = [
   {
     icon: Compass,
-    title: 'Business-aware architecture',
-    text: 'Cloud decisions mapped to reliability, cost, risk, speed, and long-term maintainability.'
+    title: 'Enterprise cloud architecture',
+    text: 'AWS and GCP designs shaped by customer requirements, governance needs, cost control, and operational readiness.'
   },
   {
     icon: Layers3,
-    title: 'Platform as an accelerator',
-    text: 'Reusable foundations that help teams deploy safely without fighting the infrastructure.'
+    title: 'Secure platform delivery',
+    text: 'Dedicated environments, Terraform-managed infrastructure, CI/CD pipelines, and DevSecOps controls that teams can operate.'
   },
   {
     icon: Users,
     title: 'Leadership through enablement',
-    text: 'Mentoring engineers, raising standards, and building operating models teams can sustain.'
+    text: 'Training, recorded courses, bootcamp delivery, internal knowledge sharing, and hands-on coaching for engineers.'
   }
 ];
 
@@ -28,8 +28,8 @@ export function About() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="About"
-          title="A technical lead for secure, scalable, and explainable cloud platforms."
-          description="David brings more than 12 years of engineering experience across infrastructure, DevOps, cloud architecture, security, operations, and team enablement. His work is grounded in production reality: the platform must be secure, observable, automated, cost-aware, and understandable by the people who run it."
+          title="A technical lead for enterprise-grade AWS and GCP platforms."
+          description="David brings 12+ years of hands-on experience designing, migrating, and operating cloud platforms across AWS, GCP, CI/CD, Infrastructure as Code, Kubernetes, DevSecOps, technical training, bootcamps, and recorded courses."
         />
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[0.92fr_1.08fr]">

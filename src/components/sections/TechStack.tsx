@@ -12,7 +12,7 @@ export function TechStack() {
         <SectionHeading
           eyebrow="Technical stack"
           title="A practical toolchain for modern cloud operations and platform delivery."
-          description="The stack favors proven enterprise tools, automation-first workflows, security guardrails, and operational visibility across the full lifecycle."
+          description="The stack reflects David's hands-on work across AWS, GCP, containers, CI/CD, Terraform, DevSecOps, monitoring, collaboration platforms, and enterprise infrastructure operations."
         />
 
         <motion.div

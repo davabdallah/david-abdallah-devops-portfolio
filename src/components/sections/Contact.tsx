@@ -8,7 +8,7 @@ const contactSignals = [
   {
     icon: CalendarCheck2,
     label: 'Engagements',
-    value: 'Cloud advisory, platform engineering, DevSecOps modernization, production recovery'
+    value: 'AWS and GCP architecture, DevSecOps modernization, Terraform platforms, Kubernetes, FinOps, and team enablement'
   },
   {
     icon: MapPin,
@@ -29,8 +29,8 @@ export function Contact() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Contact"
-          title="Bring in a technical lead for secure cloud delivery and platform outcomes."
-          description="Use this portfolio to start a conversation about cloud architecture, DevOps transformation, CI/CD modernization, infrastructure-as-code, Kubernetes, security hardening, observability, or FinOps."
+          title="Bring in a technical lead for secure cloud delivery and engineering enablement."
+          description="Use this portfolio to start a conversation about AWS and GCP architecture, DevOps transformation, CI/CD modernization, Terraform, Kubernetes, security governance, observability, FinOps, or technical training."
           align="center"
         />
 
@@ -46,8 +46,8 @@ export function Contact() {
               <p className="text-sm font-semibold uppercase text-emerald-glow">Ready for enterprise conversations</p>
               <h3 className="mt-4 text-3xl font-semibold text-white">Cloud strategy, hands-on delivery, and team enablement.</h3>
               <p className="mt-5 leading-8 text-slate-300">
-                David is positioned for senior DevOps, cloud leadership, platform engineering, consulting, and freelance client engagements where
-                reliability, security, and execution quality matter.
+                David is positioned for senior DevOps, cloud leadership, platform engineering, consulting, and enablement engagements where
+                reliability, security, cost control, and execution quality matter.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

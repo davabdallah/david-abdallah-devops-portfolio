@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <p className="text-base font-semibold text-white">{siteConfig.name}</p>
           <p className="mt-2 max-w-xl text-sm leading-6 text-slate-400">
-            Senior Cloud & DevOps Technical Lead focused on secure platforms, reliable delivery, and operational excellence.
+            {siteConfig.role} focused on secure platforms, reliable delivery, and operational excellence.
           </p>
         </div>
 

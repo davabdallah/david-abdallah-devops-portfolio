@@ -310,7 +310,7 @@ public/sitemap.xml
 public/robots.txt
 ```
 
-Replace `https://davidabdallah.dev` with the final domain.
+Confirm these files use the final production domain.
 
 ## Useful Commands
 

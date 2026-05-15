@@ -5,9 +5,9 @@ import { fadeUp, staggerContainer, viewport } from '../../utils/animations';
 import { SectionHeading } from '../ui/SectionHeading';
 
 const outcomes = [
-  'Engineers gain confidence with AWS, GCP, Terraform, Kubernetes, and CI/CD ownership.',
-  'Teams adopt repeatable release practices, security checks, and production runbooks.',
-  'Leaders receive clearer platform standards, cloud cost visibility, and operational signals.'
+  'Learners build practical confidence with AWS core services, cloud architecture, Docker, Terraform, Jenkins, and GitHub Actions.',
+  'Internal engineers receive structured DevOps guidance through knowledge-sharing sessions and direct coaching.',
+  'Teams connect training to real delivery through hands-on labs, Q&A, and production-minded use cases.'
 ];
 
 const icons = [GraduationCap, MessageSquareText, Handshake];
@@ -18,8 +18,8 @@ export function Mentorship() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Training & mentorship"
-          title="Helping engineers grow into confident owners of cloud platforms."
-          description="Strong DevOps adoption is not only a toolchain problem. David supports teams through technical coaching, enablement sessions, pairing, runbook creation, and practical leadership."
+          title="Helping engineers grow into confident cloud and DevOps practitioners."
+          description="David has delivered recorded AWS course content, live Cloud DevOps Bootcamp cohorts, internal DevOps knowledge sharing, and direct coaching for engineers across technical and career development."
         />
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[1fr_0.86fr]">
@@ -74,8 +74,8 @@ export function Mentorship() {
 
             <div className="mt-8 border-t border-white/10 pt-6">
               <p className="text-sm leading-7 text-slate-400">
-                Ideal for cloud teams that need practical upskilling, DevOps maturity, platform standards, production readiness, or a technical
-                lead who can bridge architecture and execution.
+                Ideal for teams that need practical AWS and DevOps upskilling, hands-on labs, production-minded examples, and a technical lead who
+                can bridge architecture, implementation, and enablement.
               </p>
             </div>
           </motion.div>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davidabdallah.dev/sitemap.xml
+Sitemap: https://david-abdallah-devops-portfolio.vercel.app/sitemap.xml

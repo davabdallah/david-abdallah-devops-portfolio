@@ -28,8 +28,8 @@ export function Expertise() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Core expertise"
-          title="Consulting-grade depth across cloud architecture, platform engineering, and DevSecOps."
-          description="The portfolio is structured for recruiters and freelance clients who need a technical lead capable of owning strategy, implementation, operations, security, and engineering enablement."
+          title="Consulting-grade depth across cloud architecture, DevSecOps, and platform operations."
+          description="The portfolio is structured around the work David has delivered: AWS and GCP architecture, Terraform-managed infrastructure, Kubernetes and OpenShift platforms, CI/CD, security governance, observability, FinOps, and engineer enablement."
         />
 
         <motion.div

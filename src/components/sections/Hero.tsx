@@ -23,12 +23,12 @@ export function Hero() {
           </motion.h1>
 
           <motion.p variants={fadeUp} className="mt-5 max-w-3xl text-xl font-semibold text-cyan-glow sm:text-2xl">
-            Senior Cloud & DevOps Technical Lead
+            {siteConfig.role}
           </motion.p>
 
           <motion.p variants={fadeUp} className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
-            I help organizations design, secure, automate, and operate cloud platforms that engineering teams can trust. AWS, GCP,
-            Terraform, Kubernetes, CI/CD, cloud security, observability, and FinOps delivered with production discipline.
+            I design, migrate, and operate secure AWS and GCP platforms for enterprise environments, with deep experience in DevSecOps,
+            Terraform, Kubernetes, CI/CD, cloud governance, observability, FinOps, and technical enablement.
           </motion.p>
 
           <motion.div variants={fadeUp} className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
